@@ -1,0 +1,19 @@
+# Large generated outputs (reproducible by running the notebook)
+output/cleaned_data.csv
+output/cleaned_data.xlsx
+output/clustered_articles.csv
+output/clustered_articles.xlsx
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS / Office temp files
+.DS_Store
+Thumbs.db
+~$*.xlsx
+~$*.pbix
